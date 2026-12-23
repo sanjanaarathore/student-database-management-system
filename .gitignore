@@ -1,0 +1,34 @@
+# Java build output
+*.class
+bin/
+out/
+build/
+target/
+
+# IDE settings
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# Local credentials
+db.properties
+db.*.properties
+.env
+.env.*
+
+# Downloaded drivers
+*.jar
+
+# Submission archives
+*.zip
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.swp
+*~
+Thumbs.db
